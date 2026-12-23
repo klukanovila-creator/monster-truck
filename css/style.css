@@ -93,5 +93,4 @@ body {
     cursor: pointer;
 }
 
-/* Подсветка кликабельных зон при наведении (по желанию) */
 area { cursor: pointer; }
